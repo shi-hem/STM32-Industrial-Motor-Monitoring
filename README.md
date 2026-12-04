@@ -32,3 +32,14 @@ This project is designed to monitor industrial motor conditions using an STM32 m
 Hemant Madhukar Shinde
 
 Electronics Engineering | Embedded Systems Enthusiast
+
+## Project Screenshots
+
+### Proteus Circuit Diagram
+![Proteus Circuit](Proteus_SSOfProject.png)
+
+### STM32CubeIDE Code
+![STM32 Code](CODE_SSForProject.png)
+
+### Project Configuration
+![Project Configuration](IOC_FileProject.png)
